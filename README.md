@@ -1,7 +1,7 @@
 # KIBERA-COMMUNITY-HUB
 Kibera Community Hub  A community-focused landing page built to highlight local initiatives, upcoming events, and ways to connect with activities in Kibera. Created as my Chingu Voyage 64 Solo Project while building foundational skills in web development.
 
-🔗 Live Demo: [Add your GitHub Pages or Netlify URL here]
+🔗 Live Demo: [https://amimogilberto.github.io/KIBERA-COMMUNITY-HUB/]
 
 About the Project
 
