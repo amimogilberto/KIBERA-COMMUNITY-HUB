@@ -60,3 +60,7 @@ Acknowledgments
 Built for Chingu Voyage 64 (Solo Project submission).
 
 Inspired by my home community in Kibera, Nairobi.
+
+
+<img width="1363" height="620" alt="Screenshot 2026-12-16 135048" src="https://github.com/user-attachments/assets/3246515e-1ba9-4c73-99d9-7aceeb8f7944" />
+
